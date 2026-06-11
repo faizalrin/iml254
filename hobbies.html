@@ -1,0 +1,381 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+
+    <title>HOBBIES & INTERESTS | MYSPACE</title>
+
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta name="keywords" content="hobbies, interests, activities">
+    <meta name="description" content="Hobbies and Interests Page">
+    <meta name="author" content="Faizal">
+
+    <link rel="stylesheet" type="text/css" href="css/main.css">
+    <link rel="stylesheet" type="text/css" href="css/aboutme.css">
+    <link rel="stylesheet" type="text/css" href="css/animation.css">
+
+</head>
+
+<body>
+
+    <div id="top"></div>
+
+    <div class="banner">
+        <img src="images/FAIZAL’S.png" alt="Website Banner">
+    </div>
+
+    <!-- BACK TO TOP -->
+    <a href="#top" class="back-to-top" id="backToTop">↑</a>
+
+    <!-- HEADER -->
+    <table width="100%" border="0" cellspacing="0" cellpadding="0" class="header">
+
+        <tr>
+
+            <td width="80%" align="right">
+
+                <a href="index.html">HOME</a>
+                <a href="aboutme.html">ABOUT ME</a>
+                <a href="education.html">EDUCATION</a>
+                <a href="familyfriends.html">FAMILY & FRIENDS</a>
+                <a href="hobbies.html" class="active">HOBBIES & INTERESTS</a>
+                <a href="gallery.html">GALLERY</a>
+                <a href="hometown.html">MY HOMETOWN</a>
+                <a href="contact.html">CONTACT</a>
+
+            </td>
+
+        </tr>
+
+    </table>
+
+    <br><br><br>
+
+    <!-- TITLE -->
+    <table
+        width="96%"
+        align="center"
+        border="1"
+        cellpadding="40"
+        cellspacing="0">
+
+        <tr>
+
+            <td width="33%">
+
+                <div class="index-box">
+                    INDEX
+                </div>
+
+                <h1 class="about-big">
+                    HOBBIES
+                </h1>
+
+            </td>
+
+            <td width="67%">
+
+                <h1 class="about-title">
+                    Hobbies & Interests
+                </h1>
+
+                <div class="blue-line"></div>
+
+                <p class="about-desc">
+                    A collection of activities and interests that help me balance learning, creativity and personal growth in my daily life.
+                </p>
+
+            </td>
+
+        </tr>
+
+    </table>
+
+    <br><br><br>
+
+    <!-- BLUE BAR -->
+    <div class="bluebar">
+
+        <div class="bluebar-text">
+            USER: FAIZAL SYAKIRIN // STATUS: ONLINE // MISSION: LEARN • CREATE • IMPROVE // PORTFOLIO DATABASE ACTIVE // ACCESS GRANTED
+        </div>
+
+    </div>
+
+    <br><br><br>
+
+    <!-- CONTENT -->
+    <table
+        width="96%"
+        align="center"
+        border="1"
+        cellpadding="40"
+        cellspacing="0">
+
+        <tr>
+
+            <td width="50%" valign="top">
+
+                <h2 class="section-heading">
+                    DAILY ROUTINE
+                </h2>
+
+                <p class="paragraph">
+                    My hobbies help me maintain a balanced lifestyle between academic learning and personal relaxation.
+                </p>
+
+                <ul class="paragraph">
+
+                    <li>Reading books</li>
+                    <li>Practicing web development</li>
+                    <li>Listening to music</li>
+                    <li>Watching anime, game & drama videos</li>
+                    <li>Outdoor activities and exploration</li>
+
+                </ul>
+
+                <br>
+
+                <a href="#favorites" class="blue-button">
+                    VIEW FAVORITES
+                </a>
+
+            </td>
+
+            <td width="50%" align="center">
+
+                <img
+                    src="images/chess.png"
+                    alt="Hobbies"
+                    class="about-image">
+
+            </td>
+
+        </tr>
+
+    </table>
+
+    <br><br><br>
+
+    <!-- BLUE BAR -->
+    <div class="bluebar">
+        FAVORITES // MEDIA // PERSONAL TASTE // COLLECTION
+    </div>
+
+    <br><br><br>
+
+    <!-- FAVORITES TABLE -->
+    <table
+        width="96%"
+        align="center"
+        border="1"
+        cellpadding="20"
+        cellspacing="0"
+        id="favorites">
+
+        <tr>
+
+            <td colspan="3" align="center">
+
+                <h2 class="section-heading">
+                    CURATED FAVORITES
+                </h2>
+
+            </td>
+
+        </tr>
+
+        <tr>
+
+            <th>TYPE</th>
+            <th>ITEM</th>
+            <th>REASON</th>
+
+        </tr>
+
+        <tr>
+
+            <td>Digital Book</td>
+            <td>The Quintessential Quintuplets</td>
+            <td>
+                The Quintessential Quintuplets is a Japanese manga romance series written and illustrated by Negi Haruba.
+            </td>
+
+        </tr>
+
+        <tr>
+
+            <td>MOVIE</td>
+            <td>Wednesday</td>
+            <td>
+                A deep and meaningful film about supernatural power.
+            </td>
+
+        </tr>
+
+        <tr>
+
+            <td>MUSIC</td>
+            <td>
+
+                Faraway Solicitude
+                
+                <img
+                    src="images/music.png"
+                    id="musicBtn"
+                    width="30"
+                    style="cursor:pointer;"
+                    onclick="toggleAudio()">
+
+                <audio id="music">
+                    <source src="audio/farawaysolicitude.mp3" type="audio/mpeg">
+                </audio>
+
+            </td>
+
+            <script>
+            function toggleAudio() {
+                var audio = document.getElementById("music");
+                var btn = document.getElementById("musicBtn");
+
+                if (audio.paused) {
+                    audio.play();
+                    btn.src = "images/pause.png";
+                } else {
+                    audio.pause();
+                    btn.src = "images/music.png";
+                }
+            }
+            </script>
+            <td>
+                Faraway Solicitude by Yu-Peng Chen from online game Genshin Impact - The Shimmering Voyage. It have a relaxing melody for me. Play the icon at the left to hear the music. Hope you like it too!.
+            </td>
+
+        </tr>
+
+    </table>
+
+    <br><br><br>
+
+    <!-- VIDEO SECTION -->
+    <table
+        width="96%"
+        align="center"
+        border="1"
+        cellpadding="40"
+        cellspacing="0">
+
+
+            <td class="video-cell">
+
+                <div class="about-video">
+
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/cj6NGP9nNwI?si=3H5_BSfvdt6R5Ghs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+                </div>
+
+            </td>
+
+            <td width="50%">
+
+                <h2 class="section-heading">
+                    HOBBY IN ACTION
+                </h2>
+
+                <p class="paragraph">
+                    One of my favorite activities is wacthing anime especially genre romance where I can feels the sweetness contains inside the movies or series.
+                </p>
+
+            </td>
+
+        </tr>
+
+    </table>
+
+    <br><br><br>
+
+    <!-- FOOTER -->
+    <table
+        width="100%"
+        border="0"
+        cellpadding="40"
+        cellspacing="0"
+        class="footer">
+
+        <tr>
+
+            <td width="25%" valign="top">
+
+                <h3>MySpace</h3>
+
+                <p>
+                    A personal academic journey portfolio.
+                </p>
+
+                <hr>
+
+                <p>
+                    &copy; 2026 FAIZAL. ALL RIGHTS RESERVED.
+                </p>
+
+            </td>
+
+            <td width="25%" valign="top">
+
+                <h3>EXPLORE</h3>
+
+                <p>
+                    <a href="aboutme.html">About Me</a><br><br>
+                    <a href="education.html">Education</a><br><br>
+                    <a href="gallery.html">Gallery</a><br><br>
+                    <a href="contact.html">Contact</a>
+                </p>
+
+            </td>
+
+            <td width="25%" valign="top">
+
+                <h3>GET IN TOUCH</h3>
+
+                <p>
+                    Temerloh, Pahang, Malaysia<br>
+                    syakirinfaizal09@email.com
+                </p>
+
+            </td>
+
+            <td width="25%" valign="top">
+
+                <h3>CONNECT</h3>
+
+                <p>
+                    <a href="https://www.instagram.com/_.skacang._/" target="_blank">Facebook</a><br><br>
+                    <a href="https://web.facebook.com/faizal.syakirin.5" target="_blank">Instagram</a><br><br>
+                    <a href="https://www.linkedin.com/in/faizal-syakirin-5b1552352/" target="_blank">LinkedIn</a><br><br>
+                    <a href="https://github.com/faizalrin" target="_blank">Github</a>
+                </p>
+
+            </td>
+
+        </tr>
+
+    </table>
+
+    <!-- BACK TO TOP SCRIPT -->
+    <script>
+        window.onscroll = function () {
+            var btn = document.getElementById("backToTop");
+
+            if (document.documentElement.scrollTop > 200) {
+                btn.style.display = "block";
+            } else {
+                btn.style.display = "none";
+            }
+        };
+    </script>
+
+</body>
+
+</html>

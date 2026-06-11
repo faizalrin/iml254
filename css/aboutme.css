@@ -1,0 +1,183 @@
+/* =========================
+ABOUTME.CSS
+SHARED INNER PAGES
+========================= */
+
+.about-big{
+    font-size:90px;
+    font-family:Georgia,serif;
+    margin-top:80px;
+    margin-bottom:0;
+}
+
+.about-title{
+    font-size:70px;
+    font-family:Georgia,serif;
+    margin:0;
+}
+
+.about-desc{
+    font-size:24px;
+    line-height:45px;
+}
+
+.profile-data{
+    border-collapse:collapse;
+}
+
+.profile-data td{
+    border:none;
+    padding:8px 15px 8px 0;
+    vertical-align:top;
+    font-family: "Cinzel", serif;
+    font-size: 24px;
+}
+
+.blue-line{
+    width:80px;
+    height:5px;
+    background:#005eff;
+    margin-top:30px;
+    margin-bottom:30px;
+}
+
+.index-box{
+    display:inline-block;
+    background:#111111;
+    color:white;
+    padding:10px 20px;
+    font-size:12px;
+    font-weight:bold;
+    letter-spacing:2px;
+}
+
+.about-nav{
+    border-top:1px solid #111111;
+    border-bottom:1px solid #111111;
+    font-weight:bold;
+    font-size:26px;
+    letter-spacing:2px;
+}
+
+.about-nav td{
+    border-right:1px solid #111111;
+    text-align:center;
+}
+
+.about-nav td:last-child{
+    border-right:none;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+.about-nav a{
+    color:#111111;
+    text-decoration:none;
+    display:block;
+}
+
+.about-nav a:hover{
+    color:#005eff;
+}
+
+.blue-label{
+    display:inline-block;
+    background:#005eff;
+    color:white;
+    padding:10px 20px;
+    font-size:12px;
+    font-weight:bold;
+}
+
+.orange-label{
+    display:inline-block;
+    background:#ff6500;
+    color:black;
+    padding:10px 20px;
+    font-size:12px;
+    font-weight:bold;
+}
+
+.section-heading{
+    font-size:55px;
+    font-family:Georgia,serif;
+}
+
+.small-text{
+    font-size:16px;
+    color:#666666;
+    line-height:30px;
+}
+
+.data-box{
+    border:1px solid #cccccc;
+    padding:50px;
+    width:80%;
+    color:#999999;
+}
+
+.blue-button{
+    background:#005eff;
+    color:white;
+    padding:18px 35px;
+    text-decoration:none;
+    font-weight:bold;
+    border:3px solid #111111;
+}
+
+.blue-button:hover{
+    background:#111111;
+}
+
+.paragraph{
+    font-size:22px;
+    line-height:45px;
+}
+
+.image-center{
+    text-align:center;
+}
+
+.about-image{
+    width:300px;
+    height:auto;
+}
+
+.about-video{
+    text-align:center;
+}
+
+.about-video iframe{
+    width:560px;
+    height:315px;
+    display:block;
+    margin:0 auto;
+}
+
+.video-cell{
+    text-align:center;
+}
+
+.orange-header{
+    background:#ff6500;
+    font-size:70px;
+    font-family:Georgia,serif;
+    font-weight:bold;
+    padding:40px;
+}
+
+.future-title{
+    font-size:80px;
+    font-family:Georgia,serif;
+    line-height:75px;
+}
+
+.goal-text{
+    font-size:22px;
+    font-family:Georgia,serif;
+    letter-spacing:0.5px;
+    line-height:1.8;
+    text-align:justify;
+}

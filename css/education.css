@@ -1,0 +1,114 @@
+/* =========================
+EDUCATION.CSS
+========================= */
+
+.edu-hero{
+    box-shadow:8px 8px 0px #111111;
+}
+
+.sys-box{
+    display:inline-block;
+    background:#111111;
+    color:white;
+    padding:10px 20px;
+    font-weight:bold;
+    font-size:14px;
+    margin-bottom:40px;
+}
+
+.edu-title{
+    font-family:Georgia,serif;
+    font-size:90px;
+    line-height:90px;
+    margin:0;
+}
+
+.outline-text{
+    color:white;
+    -webkit-text-stroke:1px #111111;
+}
+
+.edu-line{
+    width:5px;
+    height:100px;
+    background:#005eff;
+    float:left;
+    margin-right:25px;
+    margin-top:10px;
+}
+
+.edu-description{
+    font-size:22px;
+    line-height:50px;
+}
+
+.edu-card{
+    width:280px;
+    padding:50px 20px;
+    border:2px solid #111111;
+    background:white;
+    box-shadow:12px 12px 0px #111111;
+}
+
+.edu-img{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.edu-img img{
+    width:250px;
+    height:auto;
+    display:block;
+    margin:0 auto;
+}
+
+.ledger-title{
+    font-size:70px;
+    font-family:Georgia,serif;
+    margin-left:2%;
+}
+
+.orange-dot{
+    color:#ff6500;
+    font-size:40px;
+}
+
+.ledger-table{
+    box-shadow:8px 8px 0px #111111;
+}
+
+.ledger-header{
+    background:#06080d;
+    color:white;
+}
+
+.ledger-header th{
+    padding:25px;
+    font-size:16px;
+    letter-spacing:2px;
+}
+
+.ledger-table td{
+    font-size:18px;
+    line-height:35px;
+}
+
+.school-logo{
+    width:100px;
+    height:auto;
+}
+
+.access-btn{
+    display:inline-block;
+    padding:15px 35px;
+    border:3px solid #111111;
+    background:#f5f5f3;
+    color:#111111;
+    font-weight:bold;
+    text-decoration:none;
+}
+
+.access-btn:hover{
+    background:#005eff;
+    color:white;
+}
